@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="AxionCo – The AI infrastructure platform powering next-generation businesses. Automate, scale, and dominate your market with intelligent automation." />
+    <meta name="keywords" content="AI, SaaS, automation, machine learning, artificial intelligence, AxionCo" />
+    <title>AxionCo - Digital Growth System</title>
+    <link rel="icon" href="Assets/sssssss.png" type="image/png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=DM+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        .features-grid {
+            grid-template-columns: repeat(3, 1fr) !important;
+        }
+
+        @media (max-width: 768px) {
+            .features-grid {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ═══════════════════════════════════════
+       CUSTOM CURSOR & SCROLL PROGRESS
+  ═══════════════════════════════════════ -->
+    <div class="custom-cursor"></div>
+    <div class="scroll-progress-bar"></div>
+
+    <!-- ═══════════════════════════════════════
+       ANIMATED VIDEO BACKGROUND
+  ═══════════════════════════════════════ -->
+    <div id="bgAnimWrapper">
+        <canvas id="bgAnimCanvas"></canvas>
+        <div class="bg-anim-overlay"></div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+       CANVAS PARTICLE BACKGROUND
+  ═══════════════════════════════════════ -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════ -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <div class="logo-icon">
+                    <img src="Assets/sssssss.png" alt="AxionCo Logo" style="height: 32px; width: auto;" />
+                </div>
+                <span class="logo-text">Axion<span class="logo-accent">Co</span></span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+            </ul>
+
+            <div class="nav-cta">
+                <a href="#contact" class="btn btn-solid-orange btn-sm">Contact Us</a>
+            </div>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════ -->
+    <section id="home" class="hero">
+        <!-- Animated mesh background -->
+        <div class="hero-mesh"></div>
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+
+        <!-- Hero glow orbs -->
+        <div class="hero-glow-orb hero-glow-1"></div>
+        <div class="hero-glow-orb hero-glow-2"></div>
+
+        <!-- Floating dev icons -->
+        <div class="floating-icons" id="floatingIcons"></div>
+        <div class="floating-card fc-1">
+            <div class="fc-icon"><i class="fas fa-bolt"></i></div>
+            <div class="fc-text">
+                <span class="fc-val">+247%</span>
+                <span class="fc-label">Efficiency Gain</span>
+            </div>
+        </div>
+        <div class="floating-card fc-2">
+            <div class="fc-icon fc-green"><i class="fas fa-shield-halved"></i></div>
+            <div class="fc-text">
+                <span class="fc-val">99.98%</span>
+                <span class="fc-label">Uptime SLA</span>
+            </div>
+        </div>
+        <div class="floating-card fc-3">
+            <div class="fc-icon fc-purple"><i class="fas fa-brain"></i></div>
+            <div class="fc-text">
+                <span class="fc-val">10M+</span>
+                <span class="fc-label">AI Inferences/day</span>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span>Now in Public Beta — Join 12,000+ teams</span>
+                <i class="fas fa-arrow-right badge-arrow"></i>
+            </div>
+
+            <h1 class="hero-headline">
+                <span class="reveal-line">Build Smarter.</span>
+                <span class="reveal-line">Scale <span class="gradient-text">Effortlessly.</span></span>
+                <span class="reveal-line">Dominate with AI.</span>
+            </h1>
+
+            <p class="hero-sub reveal-fade">
+                AxionCo is the all-in-one platform that automates your workflows,
+                predicts outcomes, and accelerates growth — at enterprise scale.
+            </p>
+
+            <div class="hero-cta reveal-fade">
+                <a href="#services" class="btn btn-primary btn-lg">
+                    <span>Explore Now</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline btn-lg">
+                    <i class="fas fa-play"></i>
+                    <span>Request a Call</span>
+                </a>
+            </div>
+
+            <div class="hero-trust reveal-fade">
+                <span class="trust-label">Trusted by teams at</span>
+                <div class="trust-logos">
+                    <span class="trust-logo">Stripe</span>
+                    <span class="trust-dot">·</span>
+                    <span class="trust-logo">Notion</span>
+                    <span class="trust-dot">·</span>
+                    <span class="trust-logo">Vercel</span>
+                    <span class="trust-dot">·</span>
+                    <span class="trust-logo">Linear</span>
+                    <span class="trust-dot">·</span>
+                    <span class="trust-logo">Figma</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+       SHOWCASE / SERVICES SECTION
+  ═══════════════════════════════════════ -->
+    <section id="services" class="showcase section">
+        <div class="blob blob-4"></div>
+        <div class="container">
+            <div class="section-header reveal-up">
+                <div class="section-tag">PLATFORM</div>
+                <h2 class="section-title">See AxionCo in <span class="gradient-text">action</span></h2>
+                <p class="section-sub">A command center built for the future — intuitive, intelligent, and blazing fast.
+                </p>
+            </div>
+
+            <div class="showcase-wrapper reveal-up">
+                <div class="laptop-device" id="tiltCard">
+                    <div class="laptop-screen">
+                        <div class="laptop-camera"></div>
+                        <div class="laptop-display" style="display: flex; flex-direction: column;">
+                            <div class="laptop-ui-content" style="flex: 1; min-height: 0;">
+                                <div class="laptop-ui-header">
+                                    <div class="user-greeting">
+                                        <h2>Hey, Client</h2>
+                                        <p class="location-link">India <i class="fas fa-chevron-right"></i></p>
+                                    </div>
+                                    <button class="icon-btn outline"><i class="far fa-bell"></i></button>
+                                </div>
+
+                                <div style="display: flex; flex-direction: column;">
+                                    <!-- Page 1 (Logo) -->
+                                    <div
+                                        style="min-height: 380px; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding-top: 10px;">
+                                        <img src="Assets/AxionFinalLogp (1).png" alt="AxionCo Logo"
+                                            style="width: 250px; max-width: 90%; height: auto;"
+                                            onerror="this.src='Assets/sssssss.png'" />
+                                        <div
+                                            style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 30px; display: flex; flex-direction: column; align-items: center; gap: 8px; opacity: 0.7; animation: bounce 2s infinite;">
+                                            <span>Scroll Down</span>
+                                            <i class="fas fa-chevron-down"></i>
+                                        </div>
+                                    </div>
+
+                                    <!-- Service 1 (Full Screen) -->
+                                    <div class="service-fs-slide">
+                                        <div class="fs-number">01</div>
+                                        <div class="fs-content">
+                                            <div class="fs-icon">
+                                                <i class="fas fa-video"></i>
+                                            </div>
+                                            <h4>Content Creation</h4>
+                                            <p>Turn consistent content into predictable growth across platforms.</p>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> Video production & editing</li>
+                                                <li><i class="fas fa-check"></i> Content strategy & planning</li>
+                                                <li><i class="fas fa-check"></i> Multi-platform distribution</li>
+                                                <li><i class="fas fa-check"></i> Performance analytics</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <!-- Service 2 (Full Screen) -->
+                                    <div class="service-fs-slide">
+                                        <div class="fs-number">02</div>
+                                        <div class="fs-content">
+                                            <div class="fs-icon">
+                                                <i class="fas fa-cogs"></i>
+                                            </div>
+                                            <h4>Automation Systems</h4>
+                                            <p>Replace manual processes with scalable, intelligent systems.</p>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> Workflow automation</li>
+                                                <li><i class="fas fa-check"></i> CRM integration</li>
+                                                <li><i class="fas fa-check"></i> Email sequences</li>
+                                                <li><i class="fas fa-check"></i> Lead nurturing systems</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <!-- Service 3 (Full Screen) -->
+                                    <div class="service-fs-slide">
+                                        <div class="fs-number">03</div>
+                                        <div class="fs-content">
+                                            <div class="fs-icon">
+                                                <i class="fas fa-laptop-code"></i>
+                                            </div>
+                                            <h4>Web Services</h4>
+                                            <p>High-performance digital infrastructure designed to convert.</p>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> Custom website development</li>
+                                                <li><i class="fas fa-check"></i> E-commerce solutions</li>
+                                                <li><i class="fas fa-check"></i> Landing page optimization</li>
+                                                <li><i class="fas fa-check"></i> Performance optimization</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <!-- Service 4 (Full Screen) -->
+                                    <div class="service-fs-slide">
+                                        <div class="fs-number">04</div>
+                                        <div class="fs-content">
+                                            <div class="fs-icon">
+                                                <i class="fas fa-chart-line"></i>
+                                            </div>
+                                            <h4>Digital Marketing</h4>
+                                            <p>Data-driven campaigns engineered for measurable growth.</p>
+                                            <ul>
+                                                <li><i class="fas fa-check"></i> Paid advertising (Meta, Google)</li>
+                                                <li><i class="fas fa-check"></i> SEO & content marketing</li>
+                                                <li><i class="fas fa-check"></i> Social media management</li>
+                                                <li><i class="fas fa-check"></i> Conversion optimization</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Fake OS Taskbar -->
+                            <div class="os-taskbar">
+                                <div class="tb-left">
+                                    <i class="fab fa-windows tb-start"></i>
+                                    <div class="tb-search">
+                                        <i class="fas fa-search"></i>
+                                        <span>Type here to search</span>
+                                    </div>
+                                </div>
+                                <div class="tb-center">
+                                    <div class="tb-icon edge"><i class="fab fa-edge"></i></div>
+                                    <div class="tb-icon folder"><i class="fas fa-folder-open"></i></div>
+                                    <div class="tb-icon mail"><i class="fas fa-envelope"></i></div>
+                                    <div class="tb-icon chrome"><i class="fab fa-chrome"></i></div>
+                                </div>
+                                <div class="tb-right">
+                                    <div class="tb-tray">
+                                        <i class="fas fa-chevron-up"></i>
+                                        <i class="fas fa-wifi"></i>
+                                        <i class="fas fa-volume-up"></i>
+                                        <div class="tb-time">
+                                            <span id="tb-time-val">10:06</span>
+                                            <span id="tb-date-val">04-03-2026</span>
+                                        </div>
+                                        <i class="far fa-comment-alt"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="laptop-keyboard">
+                        <div class="keyboard-inner">
+                            <div class="kb-row kb-row-1">
+                                <div class="key esc">esc</div>
+                                <div class="key f-key">F1</div>
+                                <div class="key f-key">F2</div>
+                                <div class="key f-key">F3</div>
+                                <div class="key f-key">F4</div>
+                                <div class="key f-key">F5</div>
+                                <div class="key f-key">F6</div>
+                                <div class="key f-key">F7</div>
+                                <div class="key f-key">F8</div>
+                                <div class="key f-key">F9</div>
+                                <div class="key f-key">F10</div>
+                                <div class="key f-key">F11</div>
+                                <div class="key f-key">F12</div>
+                                <div class="key power">&#x23FB;</div>
+                            </div>
+                            <div class="kb-row">
+                                <div class="key">~</div>
+                                <div class="key">1</div>
+                                <div class="key">2</div>
+                                <div class="key">3</div>
+                                <div class="key">4</div>
+                                <div class="key">5</div>
+                                <div class="key">6</div>
+                                <div class="key">7</div>
+                                <div class="key">8</div>
+                                <div class="key">9</div>
+                                <div class="key">0</div>
+                                <div class="key">-</div>
+                                <div class="key">=</div>
+                                <div class="key delete">delete</div>
+                            </div>
+                            <div class="kb-row">
+                                <div class="key tab">tab</div>
+                                <div class="key">Q</div>
+                                <div class="key">W</div>
+                                <div class="key">E</div>
+                                <div class="key">R</div>
+                                <div class="key">T</div>
+                                <div class="key">Y</div>
+                                <div class="key">U</div>
+                                <div class="key">I</div>
+                                <div class="key">O</div>
+                                <div class="key">P</div>
+                                <div class="key">[</div>
+                                <div class="key">]</div>
+                                <div class="key">\</div>
+                            </div>
+                            <div class="kb-row">
+                                <div class="key caps">caps lock</div>
+                                <div class="key">A</div>
+                                <div class="key">S</div>
+                                <div class="key">D</div>
+                                <div class="key">F</div>
+                                <div class="key">G</div>
+                                <div class="key">H</div>
+                                <div class="key">J</div>
+                                <div class="key">K</div>
+                                <div class="key">L</div>
+                                <div class="key">;</div>
+                                <div class="key">'</div>
+                                <div class="key return">return</div>
+                            </div>
+                            <div class="kb-row">
+                                <div class="key shift-l">shift</div>
+                                <div class="key">Z</div>
+                                <div class="key">X</div>
+                                <div class="key">C</div>
+                                <div class="key">V</div>
+                                <div class="key">B</div>
+                                <div class="key">N</div>
+                                <div class="key">M</div>
+                                <div class="key">,</div>
+                                <div class="key">.</div>
+                                <div class="key">/</div>
+                                <div class="key shift-r">shift</div>
+                            </div>
+                            <div class="kb-row kb-row-6">
+                                <div class="key mod">fn</div>
+                                <div class="key mod">control</div>
+                                <div class="key mod">option</div>
+                                <div class="key cmd">command</div>
+                                <div class="key space"></div>
+                                <div class="key cmd">command</div>
+                                <div class="key mod">option</div>
+                                <div class="key arrows">
+                                    <div class="arrow-row top">
+                                        <div class="arrow-key">&#x25B2;</div>
+                                    </div>
+                                    <div class="arrow-row">
+                                        <div class="arrow-key">&#x25C0;</div>
+                                        <div class="arrow-key">&#x25BC;</div>
+                                        <div class="arrow-key">&#x25B6;</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trackpad"></div>
+                        <div class="laptop-base">
+                            <div class="laptop-notch"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="showcase-badges reveal-up">
+                <div class="sh-badge"><i class="fas fa-lock"></i> SOC 2 Type II</div>
+                <div class="sh-badge"><i class="fas fa-globe"></i> GDPR Compliant</div>
+                <div class="sh-badge"><i class="fas fa-certificate"></i> ISO 27001</div>
+                <div class="sh-badge"><i class="fas fa-shield"></i> HIPAA Ready</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+       WHO WE WORK WITH SECTION
+  ═══════════════════════════════════════ -->
+    <section id="work-with" class="work-with section">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title" style="margin-bottom: 60px; font-size: clamp(2.5rem, 5vw, 4rem);">
+                    Who We <span style="color: #FF6A00;">Work With</span>
+                </h2>
+            </div>
+
+            <div class="work-grid"
+                style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; text-align: center; margin-top: 60px;">
+
+                <div class="feature-card reveal-up" data-delay="0"
+                    style="background: #0a0a0a; padding: 40px 32px; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+                    <div class="feature-glow"></div>
+                    <h3
+                        style="font-size: 1.6rem; color: #fff; font-weight: 700; margin-bottom: 24px; position: relative; z-index: 1;">
+                        Businesses
+                        <span
+                            style="position: absolute; bottom: -12px; left: 50%; width: 60px; height: 2px; background: #FF6A00; transform: translateX(-50%);"></span>
+                    </h3>
+                    <p
+                        style="color: rgba(255,255,255,0.7); font-size: 1.05rem; line-height: 1.8; position: relative; z-index: 1;">
+                        Restaurants &middot; Gyms &middot; Clinics &middot;<br>Startups
+                    </p>
+                </div>
+
+                <div class="feature-card reveal-up" data-delay="100"
+                    style="background: #0a0a0a; padding: 40px 32px; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+                    <div class="feature-glow"></div>
+                    <h3
+                        style="font-size: 1.6rem; color: #fff; font-weight: 700; margin-bottom: 24px; position: relative; z-index: 1;">
+                        Creators
+                        <span
+                            style="position: absolute; bottom: -12px; left: 50%; width: 60px; height: 2px; background: #FF6A00; transform: translateX(-50%);"></span>
+                    </h3>
+                    <p
+                        style="color: rgba(255,255,255,0.7); font-size: 1.05rem; line-height: 1.8; position: relative; z-index: 1;">
+                        Influencers &middot; YouTubers &middot;<br>Coaches &middot; Course Sellers
+                    </p>
+                </div>
+
+                <div class="feature-card reveal-up" data-delay="200"
+                    style="background: #0a0a0a; padding: 40px 32px; display: flex; flex-direction: column; align-items: center; justify-content: center;">
+                    <div class="feature-glow"></div>
+                    <h3
+                        style="font-size: 1.6rem; color: #fff; font-weight: 700; margin-bottom: 24px; position: relative; z-index: 1;">
+                        Educators
+                        <span
+                            style="position: absolute; bottom: -12px; left: 50%; width: 60px; height: 2px; background: #FF6A00; transform: translateX(-50%);"></span>
+                    </h3>
+                    <p
+                        style="color: rgba(255,255,255,0.7); font-size: 1.05rem; line-height: 1.8; position: relative; z-index: 1;">
+                        Online Mentors &middot; Digital<br>Product Creators
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════
+       HOW IT WORKS
+  ═══════════════════════════════════════ -->
+    <section id="how-it-works" class="how-it-works section">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <div class="section-tag">PROCESS</div>
+                <h2 class="section-title">How we drive <span class="gradient-text">predictable growth</span></h2>
+                <p class="section-sub">A structured four-step methodology engineered to transform your business
+                    operations.</p>
+            </div>
+
+            <div class="steps-container">
+
+                <div class="step reveal-left" data-delay="0">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3>Discovery</h3>
+                        <p>We analyze your current position, audience, and growth opportunities to identify the
+                            highest-leverage actions.</p>
+                    </div>
+                    <div class="step-visual sv-1">
+                        <div class="sv-circle">
+                            <i class="fas fa-search"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-connector reveal-up" data-delay="100">
+                    <div class="connector-line"></div>
+                    <div class="connector-dot"></div>
+                </div>
+
+                <div class="step reveal-right" data-delay="200">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Strategy</h3>
+                        <p>We design a custom growth system tailored to your business model, audience, and revenue
+                            goals.</p>
+                    </div>
+                    <div class="step-visual sv-2">
+                        <div class="sv-circle">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-connector reveal-up" data-delay="300">
+                    <div class="connector-line"></div>
+                    <div class="connector-dot"></div>
+                </div>
+
+                <div class="step reveal-left" data-delay="400">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>Execution</h3>
+                        <p>We build and deploy your content systems, automation infrastructure, and marketing campaigns.
+                        </p>
+                    </div>
+                    <div class="step-visual sv-3">
+                        <div class="sv-circle">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-connector reveal-up" data-delay="500">
+                    <div class="connector-line"></div>
+                    <div class="connector-dot"></div>
+                </div>
+
+                <div class="step reveal-right" data-delay="600">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Scale</h3>
+                        <p>We optimize, iterate, and scale what works to maximize your return on investment.</p>
+                    </div>
+                    <div class="step-visual sv-1">
+                        <div class="sv-circle">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════
+       TESTIMONIALS
+  ═══════════════════════════════════════ -->
+    <section id="testimonials" class="testimonials section" style="padding-top: 20px;">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <div class="section-tag">TESTIMONIALS</div>
+                <h2 class="section-title">What <span class="gradient-text">Our Clients Say</span></h2>
+                <p class="section-sub">Real results from real people — here's what our clients have experienced working
+                    with AxionCo.</p>
+            </div>
+
+            <div class="testimonials-track-wrapper reveal-up">
+                <div class="testimonials-track" id="testimonialsTrack">
+
+                    <div class="testimonial-card">
+                        <div class="tc-stars">★★★★★</div>
+                        <p class="tc-text">“Our content went from average to cinematic. Engagement increased instantly.”
+                        </p>
+                        <div class="tc-author">
+                            <div class="tc-avatar">SW</div>
+                            <div class="tc-info">
+                                <strong>Swetha</strong>
+                                <span>Content Creator</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="tc-stars">★★★★★</div>
+                        <p class="tc-text">“They built a simple, user-friendly website for our clothing brand. The
+                            layout feels organized and works well”</p>
+                        <div class="tc-author">
+                            <div class="tc-avatar" style="background: linear-gradient(135deg,#FF6A00,#F59E0B)">RV</div>
+                            <div class="tc-info">
+                                <strong>Revanth</strong>
+                                <span>Clothing Brand Owner</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="tc-stars">★★★★★</div>
+                        <p class="tc-text">“The Instagram automation helped manage DMs more efficiently. It reduced
+                            manual work and made responses more consistent.”</p>
+                        <div class="tc-author">
+                            <div class="tc-avatar" style="background: linear-gradient(135deg,#FF9100,#FF6A00)">VS</div>
+                            <div class="tc-info">
+                                <strong>Vikram Sethi</strong>
+                                <span>Online Mentor</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="tc-stars">★★★★★</div>
+                        <p class="tc-text">“Their approach was structured and clear. We appreciated the regular updates
+                            and data-based decisions.”</p>
+                        <div class="tc-author">
+                            <div class="tc-avatar" style="background: linear-gradient(135deg,#F59E0B,#EF4444)">AY</div>
+                            <div class="tc-info">
+                                <strong>Ayshwarya</strong>
+                                <span>Running a Cafe</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="testimonial-controls reveal-up">
+                <button class="tc-btn" id="tcPrev"><i class="fas fa-arrow-left"></i></button>
+                <div class="tc-dots" id="tcDots"></div>
+                <button class="tc-btn" id="tcNext"><i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+       WHY AXIONCO SECTION
+  ═══════════════════════════════════════ -->
+    <section id="features" class="features section">
+        <div class="section-bg-grid"></div>
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title" style="margin-bottom: 30px;">Why <span class="gradient-text">AxionCo?</span>
+                </h2>
+                <p class="section-sub" style="font-size: 1.1rem; color: #E5E5E5;">We don't offer random services. We
+                    build scalable growth systems.</p>
+            </div>
+
+            <div class="features-grid" style="grid-template-columns: repeat(3, 1fr);">
+
+                <div class="feature-card reveal-up"
+                    style="text-align: left; padding: 40px 32px; display: flex; flex-direction: column; align-items: flex-start;"
+                    data-delay="0">
+                    <div class="feature-glow"></div>
+                    <div
+                        style="font-size: 0.75rem; font-weight: 800; letter-spacing: 1.5px; color: #FF6A00; text-transform: uppercase; margin-bottom: 24px;">
+                        STRATEGY</div>
+                    <h3
+                        style="font-size: 1.8rem; font-weight: 700; color: #fff; margin-bottom: 30px; line-height: 1.2;">
+                        System-First<br />Thinking</h3>
+                    <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem; line-height: 1.7; font-weight: 400;">We
+                        design every solution as part of a larger ecosystem — ensuring your content, automation, and
+                        infrastructure work together seamlessly.</p>
+                </div>
+
+                <div class="feature-card reveal-up"
+                    style="text-align: left; padding: 40px 32px; display: flex; flex-direction: column; align-items: flex-start;"
+                    data-delay="100">
+                    <div class="feature-glow"></div>
+                    <div
+                        style="font-size: 0.75rem; font-weight: 800; letter-spacing: 1.5px; color: #FF6A00; text-transform: uppercase; margin-bottom: 24px;">
+                        EXECUTION</div>
+                    <h3
+                        style="font-size: 1.8rem; font-weight: 700; color: #fff; margin-bottom: 30px; line-height: 1.2;">
+                        Performance-<br />Driven Execution</h3>
+                    <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem; line-height: 1.7; font-weight: 400;">
+                        Every action is backed by data. We measure, optimize, and refine continuously to maximize growth
+                        and ROI.</p>
+                </div>
+
+                <div class="feature-card reveal-up"
+                    style="text-align: left; padding: 40px 32px; display: flex; flex-direction: column; align-items: flex-start;"
+                    data-delay="200">
+                    <div class="feature-glow"></div>
+                    <div
+                        style="font-size: 0.75rem; font-weight: 800; letter-spacing: 1.5px; color: #FF6A00; text-transform: uppercase; margin-bottom: 24px;">
+                        INFRASTRUCTURE</div>
+                    <h3
+                        style="font-size: 1.8rem; font-weight: 700; color: #fff; margin-bottom: 30px; line-height: 1.2;">
+                        Scalable Digital<br />Infrastructure</h3>
+                    <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem; line-height: 1.7; font-weight: 400;">We
+                        build systems that grow with you — eliminating bottlenecks and replacing manual effort with
+                        intelligent automation.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+       TEAM SECTION
+  ═══════════════════════════════════════ -->
+    <section id="team" class="team section" style="background: #0a0a0a; position: relative; z-index: 2;">
+        <div class="section-bg-grid"></div>
+        <div class="container">
+            <div class="section-header reveal-up">
+                <div class="section-tag">OUR TEAM</div>
+                <h2 class="section-title">Meet the <span class="gradient-text">Minds</span></h2>
+                <p class="section-sub">The leaders driving strategy, technology, and execution.</p>
+            </div>
+
+            <style>
+                .team-grid {
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                    gap: 24px;
+                }
+
+                .team-card {
+                    background: var(--bg-card);
+                    border: 1px solid var(--border-glass);
+                    border-radius: var(--radius-lg);
+                    padding: 36px 20px;
+                    text-align: center;
+                    position: relative;
+                    overflow: hidden;
+                    transition: var(--transition);
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                }
+
+                .team-card:hover,
+                .team-card.featured {
+                    transform: translateY(-8px);
+                    border-color: rgba(255, 106, 0, 0.5);
+                    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 106, 0, 0.3);
+                }
+
+                .team-card:hover .team-glow,
+                .team-card.featured .team-glow {
+                    opacity: 1;
+                }
+
+                .team-glow {
+                    position: absolute;
+                    top: -50px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    width: 250px;
+                    height: 250px;
+                    background: radial-gradient(circle, rgba(255, 106, 0, 0.15), transparent 60%);
+                    border-radius: 50%;
+                    transition: opacity 0.4s ease;
+                    opacity: 0;
+                    pointer-events: none;
+                }
+
+                .team-avatar-wrapper {
+                    position: relative;
+                    width: 140px;
+                    height: 140px;
+                    margin: 0 auto 24px;
+                }
+
+                .team-avatar {
+                    width: 100%;
+                    height: 100%;
+                    border-radius: 50%;
+                    object-fit: cover;
+                    border: 1px solid var(--border-glass);
+                    transition: var(--transition-fast);
+                    position: relative;
+                    z-index: 2;
+                }
+
+                .team-card.featured .team-avatar,
+                .team-card:hover .team-avatar {
+                    border-color: rgba(255, 106, 0, 0.8);
+                    box-shadow: 0 0 24px rgba(255, 106, 0, 0.4);
+                }
+
+                .team-social {
+                    position: absolute;
+                    bottom: -15px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    display: flex;
+                    gap: 8px;
+                    z-index: 3;
+                    opacity: 0;
+                    transition: var(--transition-fast);
+                }
+
+                .team-card:hover .team-social {
+                    opacity: 1;
+                }
+
+                .team-social-link {
+                    width: 32px;
+                    height: 32px;
+                    border-radius: 50%;
+                    background: rgba(15, 15, 15, 0.9);
+                    border: 1px solid rgba(255, 106, 0, 0.5);
+                    color: #FF6A00;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 0.8rem;
+                    transition: var(--transition-fast);
+                }
+
+                .team-social-link:hover {
+                    background: #FF6A00;
+                    color: #fff;
+                    transform: scale(1.1);
+                }
+
+                .team-name {
+                    font-family: 'Poppins', sans-serif;
+                    font-size: 1.25rem;
+                    font-weight: 700;
+                    margin-bottom: 4px;
+                    position: relative;
+                    z-index: 2;
+                }
+
+                .team-role {
+                    font-size: 0.85rem;
+                    font-weight: 600;
+                    color: #FF6A00;
+                    margin-bottom: 16px;
+                    position: relative;
+                    z-index: 2;
+                }
+
+                .team-desc {
+                    font-size: 0.85rem;
+                    color: var(--text-secondary);
+                    line-height: 1.6;
+                    position: relative;
+                    z-index: 2;
+                }
+
+                .featured-indicator {
+                    position: absolute;
+                    right: 20px;
+                    top: 100px;
+                    width: 8px;
+                    height: 8px;
+                    background: #FF6A00;
+                    border-radius: 50%;
+                    box-shadow: 0 0 12px #FF6A00;
+                    opacity: 0;
+                    z-index: 3;
+                }
+
+                .team-card.active .featured-indicator {
+                    opacity: 1;
+                }
+
+                @media (max-width: 1024px) {
+                    .team-grid {
+                        grid-template-columns: repeat(2, 1fr);
+                    }
+                }
+
+                @media (max-width: 600px) {
+                    .team-grid {
+                        grid-template-columns: 1fr;
+                    }
+                }
+            </style>
+
+            <div class="team-grid">
+
+                <!-- Pranav -->
+                <div class="team-card reveal-up" data-delay="0">
+                    <div class="team-glow"></div>
+                    <div class="team-avatar-wrapper">
+                        <img src="Assets/prnv1.jpg.jpeg" alt="Pranav Reddy" class="team-avatar" />
+                        <div class="team-social">
+                            <a href="https://www.instagram.com/prnvrdyy?igsh=d3p4ODAwdHZsOGho" target="_blank"
+                                class="team-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="mailto:pranav.axionco@gmail.com" class="team-social-link" aria-label="Email"><i
+                                    class="fas fa-envelope"></i></a>
+                            <a href="https://www.linkedin.com/in/prnvrdyy?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                                target="_blank" class="team-social-link" aria-label="LinkedIn"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="team-name">Pranav Reddy</h3>
+                    <div class="team-role">Execution & Creativity Director</div>
+                    <p class="team-desc">Transforms strategy into high-performance execution — leading creative
+                        direction, implementation, and operational excellence across every client engagement.</p>
+                </div>
+
+                <!-- Harsha -->
+                <div class="team-card active reveal-up" data-delay="100">
+                    <div class="team-glow"></div>
+                    <div class="team-avatar-wrapper">
+                        <img src="Assets/harsha.jpg.jpeg" alt="Sri Harsha" class="team-avatar" />
+                        <div class="team-social">
+                            <a href="https://www.instagram.com/sriharshaa._?igsh=c3lmNzBwbXdqcGJr" target="_blank"
+                                class="team-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="mailto:hustleharsha0@gmail.com" class="team-social-link" aria-label="Email"><i
+                                    class="fas fa-envelope"></i></a>
+                            <a href="https://www.linkedin.com/in/manchikanti-sri-harsha-?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                                target="_blank" class="team-social-link" aria-label="LinkedIn"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="team-name">Sri Harsha</h3>
+                    <div class="team-role">Marketing Director</div>
+                    <p class="team-desc">Leads performance marketing and growth strategy — combining analytics, funnel
+                        optimization, and strategic positioning to maximize ROI and long-term brand equity.</p>
+                </div>
+
+                <!-- Anvith -->
+                <div class="team-card reveal-up" data-delay="200">
+                    <div class="team-glow"></div>
+                    <div class="team-avatar-wrapper">
+                        <img src="Assets/anvith.jpeg" alt="Anvith" class="team-avatar" />
+                        <div class="team-social">
+                            <a href="https://www.instagram.com/im.anvith?igsh=OXZyOG1tdGprY3Rn" target="_blank"
+                                class="team-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="mailto:anvithbikshu@gmail.com" class="team-social-link" aria-label="Email"><i
+                                    class="fas fa-envelope"></i></a>
+                            <a href="https://www.linkedin.com/in/bethi-anvithbikshu-91647031b?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                                target="_blank" class="team-social-link" aria-label="LinkedIn"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="team-name">Anvith</h3>
+                    <div class="team-role">Tech Director</div>
+                    <p class="team-desc">Builds high-performance digital infrastructure — aligning technology,
+                        automation, and optimization to create seamless growth systems.</p>
+                </div>
+
+                <!-- Uday Kiran -->
+                <div class="team-card reveal-up" data-delay="300">
+                    <div class="team-glow"></div>
+                    <div class="team-avatar-wrapper">
+                        <img src="Assets/uk.jpg.jpeg" alt="Uday" class="team-avatar" />
+                        <div class="team-social">
+                            <a href="https://www.instagram.com/___.uk._____?igsh=MWp4bTVib2x1d2F4eA==" target="_blank"
+                                class="team-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="mailto:ukiran.work@gmail.com" class="team-social-link" aria-label="Email"><i
+                                    class="fas fa-envelope"></i></a>
+                            <a href="https://www.linkedin.com/in/uk-edits-a01a26310?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                                target="_blank" class="team-social-link" aria-label="LinkedIn"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <h3 class="team-name">Uday</h3>
+                    <div class="team-role">Content Director</div>
+                    <p class="team-desc">Directs brand storytelling from concept to camera — overseeing shoots, visual
+                        execution, and strategic content systems that elevate positioning and audience trust.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+       FAQ SECTION
+  ═══════════════════════════════════════ -->
+    <section id="faq" class="section" style="background: #0a0a0a; position: relative; z-index: 2; padding-top: 20px;">
+        <div class="container">
+            <div class="section-header reveal-up" style="margin-bottom: 48px;">
+                <h2
+                    style="font-family: 'Poppins', sans-serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; text-align: center;">
+                    Still <span class="gradient-text">Thinking?</span>
+                </h2>
+                <p class="section-sub"
+                    style="text-align: center; margin-top: 14px; color: rgba(255,255,255,0.5); font-size: 0.95rem;">
+                    Clear Answers Before We Build.
+                </p>
+            </div>
+
+            <div style="max-width: 700px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px;"
+                class="faq-list">
+
+                <div class="faq-item reveal-up" data-delay="0">
+                    <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                        <span>What makes AxionCo different from other agencies?</span>
+                        <i class="fas fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We don't just deliver services — we build systems. Every solution is engineered for
+                            scalability, automation, and measurable ROI. We combine strategy, tech, and creative
+                            execution under one roof.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal-up" data-delay="50">
+                    <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                        <span>What services do you offer?</span>
+                        <i class="fas fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Content Creation & Management, Automation Systems, Web Development & Design, and Digital
+                            Marketing — including SEO, paid ads, social media, and conversion optimization.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal-up" data-delay="100">
+                    <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                        <span>How soon can I see results?</span>
+                        <i class="fas fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most clients see measurable improvements within 30–60 days. We set up tracking from day one
+                            so you can see real numbers, not vanity metrics.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal-up" data-delay="150">
+                    <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                        <span>Do you have fixed pricing plans?</span>
+                        <i class="fas fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We offer custom packages based on your business goals. Every engagement starts with a free
+                            strategy call to understand your needs and build a tailored solution.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal-up" data-delay="200">
+                    <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                        <span>What happens after I book a call?</span>
+                        <i class="fas fa-plus faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We schedule a 30-minute strategy session to audit your current setup, identify gaps, and
+                            present a clear roadmap with deliverables, timelines, and pricing.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .faq-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: border-color 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: rgba(255, 106, 0, 0.3);
+        }
+
+        .faq-question {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 24px;
+            background: none;
+            border: none;
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 500;
+            text-align: left;
+            cursor: inherit;
+            gap: 16px;
+        }
+
+        .faq-icon {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.4);
+            transition: transform 0.3s ease, color 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        .faq-item.open .faq-icon {
+            transform: rotate(45deg);
+            color: #FF6A00;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease, padding 0.35s ease;
+            padding: 0 24px;
+        }
+
+        .faq-item.open .faq-answer {
+            max-height: 200px;
+            padding: 0 24px 20px 24px;
+        }
+
+        .faq-answer p {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.88rem;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 600px) {
+            .faq-question {
+                padding: 16px 18px;
+                font-size: 0.88rem;
+            }
+
+            .faq-answer {
+                padding: 0 18px;
+            }
+
+            .faq-item.open .faq-answer {
+                padding: 0 18px 16px 18px;
+            }
+        }
+    </style>
+
+    <!-- ═══════════════════════════════════════
+       CTA SECTION
+  ═══════════════════════════════════════ -->
+    <section class="cta-section contact-section section" id="contact">
+        <div class="cta-blob cta-blob-1"></div>
+        <div class="cta-blob cta-blob-2"></div>
+        <div class="container">
+            <div class="cta-content reveal-up">
+                <h2 class="cta-headline" style="margin-bottom: 50px;">
+                    Let's Build Something <span class="gradient-text">Scalable.</span>
+                </h2>
+
+                <div class="contact-box">
+                    <form class="contact-form" action="mailto:hello@axionco.in" method="POST" enctype="text/plain">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" name="Name" class="form-input" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" name="Email" class="form-input" placeholder="Your Email" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group custom-dropdown" id="businessTypeDropdown">
+                            <input type="hidden" name="Business Type" required>
+                            <div class="form-input dropdown-selected">
+                                <span class="selected-text" style="color: rgba(255, 255, 255, 0.4);">Type of
+                                    Business</span>
+                                <i class="fas fa-chevron-down select-icon"></i>
+                            </div>
+                            <div class="dropdown-options">
+                                <div class="dropdown-option" data-value="Agency">Agency</div>
+                                <div class="dropdown-option" data-value="E-Commerce">E-Commerce</div>
+                                <div class="dropdown-option" data-value="SaaS / Software">SaaS / Software</div>
+                                <div class="dropdown-option" data-value="Local Business">Local Business</div>
+                                <div class="dropdown-option" data-value="Other">Other</div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea name="Message" class="form-input" rows="4"
+                                placeholder="Describe your current challenges and goals..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full cta-glow-btn"
+                            style="border-radius: 8px; font-weight: 600;">
+                            Send Message
+                        </button>
+
+                        <p class="contact-footnote">We respond within 24 hours.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="Assets/retouch_2026021817150821.png" alt="AxionCo Logo"
+                        style="width: 160px; height: auto; margin-bottom: 24px;" />
+                    <p class="footer-tagline">Digital growth systems engineered to scale.</p>
+                    <p class="footer-tagline" style="margin-top: 12px;">Strategy. Systems. Scale.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services" onclick="jumpToServiceSlide(1)">Content Creation &amp; Management</a>
+                        </li>
+                        <li><a href="#services" onclick="jumpToServiceSlide(2)">Automation Systems</a></li>
+                        <li><a href="#services" onclick="jumpToServiceSlide(3)">Web Services</a></li>
+                        <li><a href="#services" onclick="jumpToServiceSlide(4)">Digital Marketing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#features">About</a></li>
+                        <li><a href="#how-it-works">Process</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" style="display: flex; flex-direction: column; gap: 8px;">
+                    <h4>Get In Touch</h4>
+                    <a href="mailto:hello@axionco.in"
+                        style="font-size: 0.9rem; color: var(--text-primary); margin-bottom: 4px; display: inline-block;">hello@axionco.in</a>
+                    <a href="tel:+917569354458"
+                        style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 24px; display: inline-block;">+91
+                        75693 54458</a>
+                    <div class="footer-socials">
+                        <a href="https://www.linkedin.com/company/axionco-in/" target="_blank" class="social-link"
+                            aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/axionco.in?igsh=MXRwN2ozZXAwbWRnbw==" target="_blank"
+                            class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="tel:+917569354458" class="social-link" aria-label="Phone"><i
+                                class="fas fa-phone-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 AxionCo, Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP / ScrollTrigger / Lenis Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.35/dist/lenis.min.js"></script>
+
+    <script src="cinema.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
